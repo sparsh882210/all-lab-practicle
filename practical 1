@@ -1,0 +1,60 @@
+
+<!doctype>
+<html> 
+<head>
+<tittle></tittle>
+</head>
+<body>
+<h1><b>Introduction</b></h1>
+<p>welcome to the <b>course curriculum</B>. The page demonstrate the use of <i>html,formatting,</i><u>lists</u> and special character such as <,>.</p>
+<h3><b>Semester 1 Subjects (ordered list)</b></h3>
+<ol>
+<li>Mathematics 1</li>
+<li>Computers fundamentals</li>
+<li>Programming in c</li>
+<li>electronics basics</li>
+</ol>
+<h3><b>Programming language (unordered list)</b></h3>
+<ul>
+<li>C</li>
+<li>Java</li>
+<li>Python</li>
+<li>Java script</li>
+</ul>
+<h3><b>Course description (description list)</b></h3>
+<dl>
+<dt><b>Cprogramming</b></dt>
+<dd>Learn basics of c language including loops,arrays,and function</dd>
+<dt><b>Java</b></dt>
+<dd>Introduction to objects oriented programming concepts.</dd>
+</dl>
+<h3><b>Cources modules (nested list)</b></h3>
+<ol>
+<li>Module1:Basics</li>
+<ul>
+<li>introduction</li>
+<li>History of computers</li>
+</ul>
+<li>Module2:Programming</li>
+<ul>
+<li>variables and data type</li>
+<li>control statement</li>
+</ol>
+<h3><b>Project work(mixed list)</b></h3>
+<ul type="bullet">
+<li>Web development</li>
+<ol type="1">
+<li>html</li>
+<li>css</li>
+<li>Java script</li>
+</ol>
+<li>Database</li>
+<ol type="a">
+<Li>MY SQL</li>
+<Li>MongoDB</li>
+</ol>
+</ul>
+<h2><b>sparsh sharma</b></h2>
+<h2>2026B15410219</h2>
+</body>
+</html>
